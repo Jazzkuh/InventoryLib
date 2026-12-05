@@ -3,5 +3,5 @@ plugins {
 }
 
 dependencies {
-    compileOnly("net.kyori:adventure-api:5.1.1")
+    compileOnly("net.kyori:adventure-api:5.2.0")
 }
